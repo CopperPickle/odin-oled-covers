@@ -1,8 +1,8 @@
 {
   "pack": "Odin OLED Cover Pack",
-  "updatedAt": "2026-12-01T23:07:03.302Z",
-  "count": 31,
-  "totalFiles": 62,
+  "updatedAt": "2026-12-01T23:29:08.462Z",
+  "count": 36,
+  "totalFiles": 72,
   "catalogs": [
     {
       "slug": "latest-movies",
@@ -192,6 +192,51 @@
       "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/western.png",
       "verticalPngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/western.png",
       "horizontalPngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/horizontal/western.png"
+    },
+    {
+      "slug": "80s",
+      "title": "80s",
+      "catalogId": "tmdb.decade.1980s",
+      "group": "Decades",
+      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/80s.png",
+      "verticalPngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/80s.png",
+      "horizontalPngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/horizontal/80s.png"
+    },
+    {
+      "slug": "90s",
+      "title": "90s",
+      "catalogId": "tmdb.decade.1990s",
+      "group": "Decades",
+      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/90s.png",
+      "verticalPngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/90s.png",
+      "horizontalPngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/horizontal/90s.png"
+    },
+    {
+      "slug": "00s",
+      "title": "00s",
+      "catalogId": "tmdb.decade.2000s",
+      "group": "Decades",
+      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/00s.png",
+      "verticalPngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/00s.png",
+      "horizontalPngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/horizontal/00s.png"
+    },
+    {
+      "slug": "10s",
+      "title": "10s",
+      "catalogId": "tmdb.decade.2010s",
+      "group": "Decades",
+      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/10s.png",
+      "verticalPngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/10s.png",
+      "horizontalPngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/horizontal/10s.png"
+    },
+    {
+      "slug": "20s",
+      "title": "20s",
+      "catalogId": "tmdb.decade.2020s",
+      "group": "Decades",
+      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/20s.png",
+      "verticalPngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/20s.png",
+      "horizontalPngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/horizontal/20s.png"
     },
     {
       "slug": "netflix",

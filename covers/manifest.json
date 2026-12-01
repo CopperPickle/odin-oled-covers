@@ -1,8 +1,36 @@
 {
   "pack": "Odin OLED Cover Pack",
-  "updatedAt": "2026-12-01T17:56:44.347Z",
-  "count": 52,
+  "updatedAt": "2026-12-01T21:10:20.635Z",
+  "count": 31,
   "catalogs": [
+    {
+      "slug": "latest-movies",
+      "title": "Latest Movies",
+      "catalogId": "tmdb.latest.movie",
+      "group": "Featured",
+      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/latest-movies.png"
+    },
+    {
+      "slug": "trending-movies",
+      "title": "Trending Movies",
+      "catalogId": "tmdb.trending.movie",
+      "group": "Featured",
+      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/trending-movies.png"
+    },
+    {
+      "slug": "latest-shows",
+      "title": "Latest Shows",
+      "catalogId": "tmdb.latest.series",
+      "group": "Featured",
+      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/latest-shows.png"
+    },
+    {
+      "slug": "trending-shows",
+      "title": "Trending Shows",
+      "catalogId": "tmdb.trending.series",
+      "group": "Featured",
+      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/trending-shows.png"
+    },
     {
       "slug": "action",
       "title": "Action",
@@ -191,181 +219,6 @@
       "catalogId": "mal.network.crunchyroll",
       "group": "Streaming",
       "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/crunchyroll.png"
-    },
-    {
-      "slug": "a24",
-      "title": "A24",
-      "catalogId": "mdblist.studio.a24",
-      "group": "Streaming",
-      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/a24.png"
-    },
-    {
-      "slug": "criterion",
-      "title": "Criterion",
-      "catalogId": "mdblist.criterion",
-      "group": "Streaming",
-      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/criterion.png"
-    },
-    {
-      "slug": "mubi",
-      "title": "MUBI",
-      "catalogId": "mdblist.network.mubi",
-      "group": "Streaming",
-      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/mubi.png"
-    },
-    {
-      "slug": "movies",
-      "title": "Movies",
-      "catalogId": "tmdb.movies.oled",
-      "group": "OLED Black",
-      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/movies.png"
-    },
-    {
-      "slug": "series",
-      "title": "Series",
-      "catalogId": "tvdb.series.oled",
-      "group": "OLED Black",
-      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/series.png"
-    },
-    {
-      "slug": "anime",
-      "title": "Anime",
-      "catalogId": "mal.anime.oled",
-      "group": "OLED Black",
-      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/anime.png"
-    },
-    {
-      "slug": "4k-uhd",
-      "title": "4K UHD",
-      "catalogId": "aiostreams.uhd.oled",
-      "group": "OLED Black",
-      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/4k-uhd.png"
-    },
-    {
-      "slug": "trending",
-      "title": "Trending",
-      "catalogId": "tmdb.trending.oled",
-      "group": "OLED Black",
-      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/trending.png"
-    },
-    {
-      "slug": "watchlist",
-      "title": "Watchlist",
-      "catalogId": "trakt.watchlist.oled",
-      "group": "OLED Black",
-      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/watchlist.png"
-    },
-    {
-      "slug": "trending-movies",
-      "title": "Trending Movies",
-      "catalogId": "tmdb.trending.movie",
-      "group": "Discovery",
-      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/trending-movies.png"
-    },
-    {
-      "slug": "popular-series",
-      "title": "Popular Series",
-      "catalogId": "tmdb.popular.series",
-      "group": "Discovery",
-      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/popular-series.png"
-    },
-    {
-      "slug": "top-rated-cinema",
-      "title": "Top Rated Cinema",
-      "catalogId": "tmdb.top.movie",
-      "group": "Discovery",
-      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/top-rated-cinema.png"
-    },
-    {
-      "slug": "new-digital-releases",
-      "title": "New Digital Releases",
-      "catalogId": "mdblist.digital.new",
-      "group": "Discovery",
-      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/new-digital-releases.png"
-    },
-    {
-      "slug": "box-office-hits",
-      "title": "Box Office Hits",
-      "catalogId": "trakt.boxoffice",
-      "group": "Discovery",
-      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/box-office-hits.png"
-    },
-    {
-      "slug": "coming-soon",
-      "title": "Coming Soon",
-      "catalogId": "tmdb.upcoming.movie",
-      "group": "Discovery",
-      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/coming-soon.png"
-    },
-    {
-      "slug": "seasonal-anime",
-      "title": "Seasonal Anime",
-      "catalogId": "mal.seasonal.anime",
-      "group": "Anime",
-      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/seasonal-anime.png"
-    },
-    {
-      "slug": "studio-ghibli",
-      "title": "Studio Ghibli",
-      "catalogId": "mdblist.studio.ghibli",
-      "group": "Anime",
-      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/studio-ghibli.png"
-    },
-    {
-      "slug": "mdblist-top-100",
-      "title": "MDBList Top 100",
-      "catalogId": "mdblist.top100.all",
-      "group": "Curated",
-      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/mdblist-top-100.png"
-    },
-    {
-      "slug": "trakt-watchlist",
-      "title": "Trakt Watchlist",
-      "catalogId": "trakt.user.watchlist",
-      "group": "Curated",
-      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/trakt-watchlist.png"
-    },
-    {
-      "slug": "4k-hdr-remux",
-      "title": "4K HDR Remux",
-      "catalogId": "aiostreams.quality.remux4k",
-      "group": "Quality & Streams",
-      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/4k-hdr-remux.png"
-    },
-    {
-      "slug": "dolby-vision",
-      "title": "Dolby Vision",
-      "catalogId": "aiostreams.format.dolbyvision",
-      "group": "Quality & Streams",
-      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/dolby-vision.png"
-    },
-    {
-      "slug": "instant-cached",
-      "title": "Instant Cached",
-      "catalogId": "aiostreams.debrid.cached",
-      "group": "Quality & Streams",
-      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/instant-cached.png"
-    },
-    {
-      "slug": "live-and-sports",
-      "title": "Live & Sports",
-      "catalogId": "aiostreams.live.channels",
-      "group": "Quality & Streams",
-      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/live-and-sports.png"
-    },
-    {
-      "slug": "world-cinema-4k",
-      "title": "World Cinema 4K",
-      "catalogId": "aiostreams.world.uhd",
-      "group": "Quality & Streams",
-      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/world-cinema-4k.png"
-    },
-    {
-      "slug": "director-cuts",
-      "title": "Director Cuts",
-      "catalogId": "aiostreams.edition.extended",
-      "group": "Quality & Streams",
-      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/director-cuts.png"
     }
   ]
 }

@@ -1,224 +1,287 @@
 {
   "pack": "Odin OLED Cover Pack",
-  "updatedAt": "2026-12-01T21:11:29.346Z",
+  "updatedAt": "2026-12-01T23:07:03.302Z",
   "count": 31,
+  "totalFiles": 62,
   "catalogs": [
     {
       "slug": "latest-movies",
       "title": "Latest Movies",
       "catalogId": "tmdb.latest.movie",
       "group": "Featured",
-      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/latest-movies.png"
+      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/latest-movies.png",
+      "verticalPngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/latest-movies.png",
+      "horizontalPngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/horizontal/latest-movies.png"
     },
     {
       "slug": "trending-movies",
       "title": "Trending Movies",
       "catalogId": "tmdb.trending.movie",
       "group": "Featured",
-      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/trending-movies.png"
+      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/trending-movies.png",
+      "verticalPngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/trending-movies.png",
+      "horizontalPngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/horizontal/trending-movies.png"
     },
     {
       "slug": "latest-shows",
       "title": "Latest Shows",
       "catalogId": "tmdb.latest.series",
       "group": "Featured",
-      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/latest-shows.png"
+      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/latest-shows.png",
+      "verticalPngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/latest-shows.png",
+      "horizontalPngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/horizontal/latest-shows.png"
     },
     {
       "slug": "trending-shows",
       "title": "Trending Shows",
       "catalogId": "tmdb.trending.series",
       "group": "Featured",
-      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/trending-shows.png"
+      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/trending-shows.png",
+      "verticalPngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/trending-shows.png",
+      "horizontalPngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/horizontal/trending-shows.png"
     },
     {
       "slug": "action",
       "title": "Action",
       "catalogId": "tmdb.genre.action",
       "group": "Genres",
-      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/action.png"
+      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/action.png",
+      "verticalPngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/action.png",
+      "horizontalPngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/horizontal/action.png"
     },
     {
       "slug": "adventure",
       "title": "Adventure",
       "catalogId": "tmdb.genre.adventure",
       "group": "Genres",
-      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/adventure.png"
+      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/adventure.png",
+      "verticalPngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/adventure.png",
+      "horizontalPngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/horizontal/adventure.png"
     },
     {
       "slug": "animation",
       "title": "Animation",
       "catalogId": "tmdb.genre.animation",
       "group": "Genres",
-      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/animation.png"
+      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/animation.png",
+      "verticalPngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/animation.png",
+      "horizontalPngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/horizontal/animation.png"
     },
     {
       "slug": "comedy",
       "title": "Comedy",
       "catalogId": "tmdb.genre.comedy",
       "group": "Genres",
-      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/comedy.png"
+      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/comedy.png",
+      "verticalPngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/comedy.png",
+      "horizontalPngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/horizontal/comedy.png"
     },
     {
       "slug": "crime",
       "title": "Crime",
       "catalogId": "tmdb.genre.crime",
       "group": "Genres",
-      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/crime.png"
+      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/crime.png",
+      "verticalPngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/crime.png",
+      "horizontalPngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/horizontal/crime.png"
     },
     {
       "slug": "drama",
       "title": "Drama",
       "catalogId": "tmdb.genre.drama",
       "group": "Genres",
-      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/drama.png"
+      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/drama.png",
+      "verticalPngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/drama.png",
+      "horizontalPngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/horizontal/drama.png"
     },
     {
       "slug": "documentary",
       "title": "Documentary",
       "catalogId": "tmdb.genre.documentary",
       "group": "Genres",
-      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/documentary.png"
+      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/documentary.png",
+      "verticalPngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/documentary.png",
+      "horizontalPngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/horizontal/documentary.png"
     },
     {
       "slug": "fantasy",
       "title": "Fantasy",
       "catalogId": "tmdb.genre.fantasy",
       "group": "Genres",
-      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/fantasy.png"
+      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/fantasy.png",
+      "verticalPngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/fantasy.png",
+      "horizontalPngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/horizontal/fantasy.png"
     },
     {
       "slug": "historical",
       "title": "Historical",
       "catalogId": "tmdb.genre.history",
       "group": "Genres",
-      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/historical.png"
+      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/historical.png",
+      "verticalPngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/historical.png",
+      "horizontalPngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/horizontal/historical.png"
     },
     {
       "slug": "mystery",
       "title": "Mystery",
       "catalogId": "tmdb.genre.mystery",
       "group": "Genres",
-      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/mystery.png"
+      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/mystery.png",
+      "verticalPngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/mystery.png",
+      "horizontalPngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/horizontal/mystery.png"
     },
     {
       "slug": "musicals",
       "title": "Musicals",
       "catalogId": "tmdb.genre.music",
       "group": "Genres",
-      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/musicals.png"
+      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/musicals.png",
+      "verticalPngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/musicals.png",
+      "horizontalPngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/horizontal/musicals.png"
     },
     {
       "slug": "romance",
       "title": "Romance",
       "catalogId": "tmdb.genre.romance",
       "group": "Genres",
-      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/romance.png"
+      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/romance.png",
+      "verticalPngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/romance.png",
+      "horizontalPngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/horizontal/romance.png"
     },
     {
       "slug": "sci-fi",
       "title": "Sci-Fi",
       "catalogId": "tmdb.genre.scifi",
       "group": "Genres",
-      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/sci-fi.png"
+      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/sci-fi.png",
+      "verticalPngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/sci-fi.png",
+      "horizontalPngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/horizontal/sci-fi.png"
     },
     {
       "slug": "thriller",
       "title": "Thriller",
       "catalogId": "tmdb.genre.thriller",
       "group": "Genres",
-      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/thriller.png"
+      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/thriller.png",
+      "verticalPngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/thriller.png",
+      "horizontalPngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/horizontal/thriller.png"
     },
     {
       "slug": "reality-tv",
       "title": "Reality TV",
       "catalogId": "tmdb.genre.reality",
       "group": "Genres",
-      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/reality-tv.png"
+      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/reality-tv.png",
+      "verticalPngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/reality-tv.png",
+      "horizontalPngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/horizontal/reality-tv.png"
     },
     {
       "slug": "horror",
       "title": "Horror",
       "catalogId": "tmdb.genre.horror",
       "group": "Genres",
-      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/horror.png"
+      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/horror.png",
+      "verticalPngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/horror.png",
+      "horizontalPngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/horizontal/horror.png"
     },
     {
       "slug": "western",
       "title": "Western",
       "catalogId": "tmdb.genre.western",
       "group": "Genres",
-      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/western.png"
+      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/western.png",
+      "verticalPngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/western.png",
+      "horizontalPngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/horizontal/western.png"
     },
     {
       "slug": "netflix",
       "title": "Netflix",
       "catalogId": "tmdb.network.netflix",
       "group": "Streaming",
-      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/netflix.png"
+      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/netflix.png",
+      "verticalPngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/netflix.png",
+      "horizontalPngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/horizontal/netflix.png"
     },
     {
       "slug": "apple-tv-plus",
       "title": "Apple TV+",
       "catalogId": "tmdb.network.appletv",
       "group": "Streaming",
-      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/apple-tv-plus.png"
+      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/apple-tv-plus.png",
+      "verticalPngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/apple-tv-plus.png",
+      "horizontalPngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/horizontal/apple-tv-plus.png"
     },
     {
       "slug": "max",
       "title": "Max",
       "catalogId": "tmdb.network.max",
       "group": "Streaming",
-      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/max.png"
+      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/max.png",
+      "verticalPngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/max.png",
+      "horizontalPngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/horizontal/max.png"
     },
     {
       "slug": "disney-plus",
       "title": "Disney+",
       "catalogId": "tmdb.network.disney",
       "group": "Streaming",
-      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/disney-plus.png"
+      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/disney-plus.png",
+      "verticalPngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/disney-plus.png",
+      "horizontalPngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/horizontal/disney-plus.png"
     },
     {
       "slug": "prime-video",
       "title": "Prime Video",
       "catalogId": "tmdb.network.prime",
       "group": "Streaming",
-      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/prime-video.png"
+      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/prime-video.png",
+      "verticalPngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/prime-video.png",
+      "horizontalPngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/horizontal/prime-video.png"
     },
     {
       "slug": "hulu",
       "title": "Hulu",
       "catalogId": "tmdb.network.hulu",
       "group": "Streaming",
-      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/hulu.png"
+      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/hulu.png",
+      "verticalPngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/hulu.png",
+      "horizontalPngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/horizontal/hulu.png"
     },
     {
       "slug": "paramount-plus",
       "title": "Paramount+",
       "catalogId": "tmdb.network.paramount",
       "group": "Streaming",
-      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/paramount-plus.png"
+      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/paramount-plus.png",
+      "verticalPngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/paramount-plus.png",
+      "horizontalPngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/horizontal/paramount-plus.png"
     },
     {
       "slug": "peacock",
       "title": "Peacock",
       "catalogId": "tmdb.network.peacock",
       "group": "Streaming",
-      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/peacock.png"
+      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/peacock.png",
+      "verticalPngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/peacock.png",
+      "horizontalPngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/horizontal/peacock.png"
     },
     {
       "slug": "discovery-plus",
       "title": "discovery+",
       "catalogId": "tmdb.network.discoveryplus",
       "group": "Streaming",
-      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/discovery-plus.png"
+      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/discovery-plus.png",
+      "verticalPngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/discovery-plus.png",
+      "horizontalPngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/horizontal/discovery-plus.png"
     },
     {
       "slug": "crunchyroll",
       "title": "Crunchyroll",
       "catalogId": "mal.network.crunchyroll",
       "group": "Streaming",
-      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/crunchyroll.png"
+      "pngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/crunchyroll.png",
+      "verticalPngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/crunchyroll.png",
+      "horizontalPngUrl": "https://raw.githubusercontent.com/CopperPickle/odin-oled-covers/main/covers/horizontal/crunchyroll.png"
     }
   ]
 }
